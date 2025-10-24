@@ -2,6 +2,7 @@
 node_modules/
 .pnpm-store/
 bun.lockb
+agent.json
 
 # Build outputs
 dist/
