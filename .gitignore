@@ -1,0 +1,86 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+bun.lockb
+
+# Build outputs
+dist/
+.adk/
+*.tsbuildinfo
+
+# Botpress specific
+.botpress/
+agent.db
+agent.db-*
+.bp/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+secrets.json
+config.local.*
+
+# API Keys & Tokens (extra safety)
+*apikey*
+*api-key*
+*secret*
+*token*
+*private*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+.coverage
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
+
+# Debug files
+.vscode-test/
+*.cpuprofile
+*.heapsnapshot
